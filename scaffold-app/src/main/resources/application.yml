@@ -1,0 +1,8 @@
+persistence:
+  type: jpa
+
+security:
+  enabled: false
+
+mq:
+  type: kafka
